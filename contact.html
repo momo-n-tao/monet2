@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="クロード・モネの架空ポートフォリオサイトです。">
+    <title>Claude Monet Portfolio</title>
+
+    <link rel="stylesheet" href="../../ress.css">
+
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="icon" type="image/jpg" href="./img/claudemonet.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="wrapper space20">
+        <h1><a href="./index.html">Claude Monet</a></h1>
+
+        <div class="hamburger">
+            <div class="hamBtn">
+                <span></span>
+            </div>
+
+            <nav class="hamCont">
+                <ul>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./works.html">Works</a></li>
+                    <li><a href="./news.html">News</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="#"><img src="./img/icon-instagram.png" alt="インスタグラムアイコン" class="nav-icon"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mv-slide">
+        <img class="mv" src="./img/01.jpeg" alt="メインビジュアル">
+        <img class="mv" src="./img/02.jpeg" alt="メインビジュアル">
+        <img class="mv" src="./img/1933.1157 - Water Lilies.jpg" alt="メインビジュアル">
+        <img class="mv" src="./img/1922.426 - Bordighera.jpg" alt="メインビジュアル">
+        <img class="mv" src="./img/1933.443 - Cliff Walk at Pourville.jpg" alt="メインビジュアル">
+        <img class="mv" src="./img/06.jpeg" alt="メインビジュアル">
+    </div>
+
+    <main class="wrapper">
+
+        <section id="contact" class="contact">
+            <div class="text-center space20 title">
+                <h2>Contact</h2>
+                <p>お問い合わせ</p>
+            </div>
+            <p class="text-center text">作品に関するお問い合わせ、展覧会のご依頼など、お気軽にご連絡ください。</p>
+            <form action="example.php" method="post" name="contact-form" class="space20">
+                <div class="contact-item">
+                    <p>NAME</p>
+                    <input type="text">
+                </div>
+                <div class="contact-item">
+                    <p>E-mail</p>
+                    <input type="email">
+                </div>
+                <div class="contact-item message">
+                    <p>MESSAGE</p>
+                    <textarea name="MESSAGE" placeholder="メッセージを入力"></textarea>
+                </div>
+                <input type="submit" value="Send" class="space20">
+            </form>
+
+            <p class="text-center other">その他の連絡先</p>
+            <div class="other-cont">
+                <div class="icon">
+                    <img src="./img/icon-instagram.png" alt="Instagram">
+                    <p>Instagram</p>
+                </div>
+                <div class="icon">
+                    <img src="./img/icon-mail.png" alt="mail">
+                    <p>claudemonet@art.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="wrapper">
+        <a class="pagetop" href="#"><span class="pagetopArrow"></span></a>
+
+        <small class="space20">&copy;Claude Monet</small>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
